@@ -25,6 +25,10 @@
 - [8. Future Architecture](#future)
 
 ---
+
+https://github.com/user-attachments/assets/545b64fc-e812-4164-8a8b-941c0caa9677
+
+
 <img width="450" height="300" alt="Screenshot 1" src="https://github.com/mohamedarifq8-alt/Unitree-G1-RL/blob/main/videos/Screenshot%20(1).png?raw=true" />
 <img width="450" height="300" alt="Screenshot 2" src="https://github.com/mohamedarifq8-alt/Unitree-G1-RL/blob/main/videos/Screenshot%20(2).png?raw=true" />
 
